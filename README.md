@@ -1,5 +1,11 @@
 # M3U8 Downloader
 
+> [!WARNING]
+> **This project is archived and no longer maintained.**
+> It has been replaced by [**RayoHX Desktop**](https://github.com/coldsofttech/RayoHX-Desktop), the actively
+> developed successor. Please switch to RayoHX Desktop for new features, fixes and support. This package stays
+> available on PyPI as-is, but will not receive further updates.
+
 M3U8 Downloader UI is a Python-based graphical user interface (GUI) application designed to simplify the process of
 downloading and concatenating video files using the [pym3u8downloader](https://github.com/coldsofttech/pym3u8downloader)
 package.

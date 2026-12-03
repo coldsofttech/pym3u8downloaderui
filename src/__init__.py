@@ -14,7 +14,13 @@ class Constants:
     """This class holds all the constant values used in the application"""
 
     APP_TITLE = 'M3U8 Downloader'  # Title of the application
-    APP_VERSION = '0.1.5'  # Version of the application
+    APP_VERSION = '0.1.6'  # Version of the application
+    ARCHIVED_TITLE = 'Project archived'  # Title of the archive notice
+    ARCHIVED_MESSAGE = (
+        'M3U8 Downloader is archived and no longer maintained.\n\n'
+        'Please move to RayoHX Desktop for new features, fixes and support.'
+    )  # Message of the archive notice
+    ARCHIVED_LINK = 'https://github.com/coldsofttech/RayoHX-Desktop'  # Link to the successor
     APP_PACKAGE_NAME = 'pym3u8downloaderui'  # Package name of the application
     APP_PACKAGE_DESCRIPTION = """
     M3U8 Downloader UI is a Python-based graphical user interface (GUI) application designed
@@ -627,6 +633,10 @@ class DownloadThread(threading.Thread):
 def main():
     root = tk.Tk()
     M3U8DownloaderUI(root)
+    if messagebox.askyesno(
+            Constants.ARCHIVED_TITLE, Constants.ARCHIVED_MESSAGE + '\n\nOpen RayoHX Desktop now?'
+    ):
+        webbrowser.open(Constants.ARCHIVED_LINK)
     root.mainloop()
 
 
